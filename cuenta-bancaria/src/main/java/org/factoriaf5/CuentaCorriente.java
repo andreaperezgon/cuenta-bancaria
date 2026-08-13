@@ -36,3 +36,15 @@ public void consignar(float cantidad) {
         super.consignar(cantidad);
     }
 }
+@Override
+public void extractoMensual() {
+    super.extractoMensual();
+}
+@Override
+public void imprimir() {
+    System.out.println("Saldo: " + saldo);
+    System.out.println("Comisión mensual: " + comisionMensual);
+    System.out.println("Número de transacciones: "
+            + (numeroConsignaciones + numeroRetiros));
+    System.out.println("Sobregiro: " + sobregiro);
+}
