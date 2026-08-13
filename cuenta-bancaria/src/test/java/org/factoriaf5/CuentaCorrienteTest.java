@@ -15,4 +15,14 @@ public class CuentaCorrienteTest {
         assertEquals(0, cuenta.saldo);
         assertEquals(3000, cuenta.getSobregiro());
     }
+    @Test
+void consignarReduceElSobregiro() {
+    CuentaCorriente cuenta = new CuentaCorriente(5000, 12);
+
+    cuenta.retirar(8000);
+    cuenta.consignar(2000);
+
+    assertEquals(1000, cuenta.getSobregiro());
+    assertEquals(0, cuenta.saldo);
+}
 }
