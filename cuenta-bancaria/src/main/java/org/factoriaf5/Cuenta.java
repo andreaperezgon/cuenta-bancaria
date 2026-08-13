@@ -34,3 +34,10 @@ public void extractoMensual() {
     saldo -= comisionMensual;
     calcularInteresMensual();
 }
+public void imprimir() {
+    System.out.println("Saldo: " + saldo);
+    System.out.println("Número de consignaciones: " + numeroConsignaciones);
+    System.out.println("Número de retiros: " + numeroRetiros);
+    System.out.println("Tasa anual: " + tasaAnual);
+    System.out.println("Comisión mensual: " + comisionMensual);
+}
