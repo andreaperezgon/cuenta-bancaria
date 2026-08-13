@@ -9,3 +9,9 @@ public class CuentaAhorros extends Cuenta {
         this.activa = saldo >= 10000;
     }
 }
+@Override
+public void consignar(float cantidad) {
+    if (activa) {
+        super.consignar(cantidad);
+    }
+}
