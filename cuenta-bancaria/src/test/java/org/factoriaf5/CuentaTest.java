@@ -30,4 +30,12 @@ void noPermiteRetirarMasDineroQueElSaldo() {
 
     assertEquals(1000, cuenta.saldo);
 }
+@Test
+void calculaInteresMensual() {
+    Cuenta cuenta = new Cuenta(10000, 12);
+
+    cuenta.calcularInteresMensual();
+
+    assertEquals(10100, cuenta.saldo);
+}
 }
