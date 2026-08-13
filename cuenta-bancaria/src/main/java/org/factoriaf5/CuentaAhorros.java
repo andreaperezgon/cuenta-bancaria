@@ -15,3 +15,9 @@ public void consignar(float cantidad) {
         super.consignar(cantidad);
     }
 }
+@Override
+public void retirar(float cantidad) {
+    if (activa) {
+        super.retirar(cantidad);
+    }
+}
