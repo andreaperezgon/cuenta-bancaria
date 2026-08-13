@@ -45,4 +45,12 @@ void cuentaActivaPermiteRetirar() {
 
     assertEquals(13000, cuenta.saldo);
 }
+@Test
+void cuentaInactivaNoPermiteRetirar() {
+    CuentaAhorros cuenta = new CuentaAhorros(5000, 12);
+
+    cuenta.retirar(1000);
+
+    assertEquals(5000, cuenta.saldo);
+}
 }
