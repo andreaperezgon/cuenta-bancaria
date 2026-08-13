@@ -31,3 +31,10 @@ public void extractoMensual() {
 
     activa = saldo >= 10000;
 }
+@Override
+public void imprimir() {
+    System.out.println("Saldo: " + saldo);
+    System.out.println("Comisión mensual: " + comisionMensual);
+    System.out.println("Número de transacciones: "
+            + (numeroConsignaciones + numeroRetiros));
+}
