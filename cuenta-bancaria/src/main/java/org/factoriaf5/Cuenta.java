@@ -19,3 +19,9 @@ public void consignar(float cantidad) {
     saldo += cantidad;
     numeroConsignaciones++;
 }
+public void retirar(float cantidad) {
+    if (cantidad <= saldo) {
+        saldo -= cantidad;
+        numeroRetiros++;
+    }
+}
