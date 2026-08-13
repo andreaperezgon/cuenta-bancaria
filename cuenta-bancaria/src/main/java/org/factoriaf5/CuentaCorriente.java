@@ -8,7 +8,7 @@ public class CuentaCorriente extends Cuenta {
         super(saldo, tasaAnual);
         this.sobregiro = 0;
     }
-}
+
 @Override
 public void retirar(float cantidad) {
     if (cantidad <= saldo) {
@@ -47,4 +47,5 @@ public void imprimir() {
     System.out.println("Número de transacciones: "
             + (numeroConsignaciones + numeroRetiros));
     System.out.println("Sobregiro: " + sobregiro);
+}
 }

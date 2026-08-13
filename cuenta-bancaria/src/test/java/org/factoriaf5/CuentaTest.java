@@ -1,0 +1,17 @@
+package org.factoriaf5;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+import org.junit.jupiter.api.Test;
+
+public class CuentaTest {
+
+    @Test
+    void consignarAumentaElSaldo() {
+        Cuenta cuenta = new Cuenta(1000, 12);
+
+        cuenta.consignar(500);
+
+        assertEquals(1500, cuenta.saldo);
+    }
+}

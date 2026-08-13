@@ -7,7 +7,7 @@ public class Cuenta {
     protected int numeroRetiros;
     protected float tasaAnual;
     protected float comisionMensual;
-}
+
 public Cuenta(float saldo, float tasaAnual) {
     this.saldo = saldo;
     this.tasaAnual = tasaAnual;
@@ -40,4 +40,5 @@ public void imprimir() {
     System.out.println("Número de retiros: " + numeroRetiros);
     System.out.println("Tasa anual: " + tasaAnual);
     System.out.println("Comisión mensual: " + comisionMensual);
+}
 }

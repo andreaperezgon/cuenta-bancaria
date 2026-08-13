@@ -8,7 +8,7 @@ public class CuentaAhorros extends Cuenta {
         super(saldo, tasaAnual);
         this.activa = saldo >= 10000;
     }
-}
+
 @Override
 public void consignar(float cantidad) {
     if (activa) {
@@ -37,4 +37,5 @@ public void imprimir() {
     System.out.println("Comisión mensual: " + comisionMensual);
     System.out.println("Número de transacciones: "
             + (numeroConsignaciones + numeroRetiros));
+}
 }
