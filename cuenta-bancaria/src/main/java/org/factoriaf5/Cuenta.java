@@ -25,3 +25,8 @@ public void retirar(float cantidad) {
         numeroRetiros++;
     }
 }
+public void calcularInteresMensual() {
+    float tasaMensual = tasaAnual / 12;
+    float interesMensual = saldo * tasaMensual / 100;
+    saldo += interesMensual;
+}
