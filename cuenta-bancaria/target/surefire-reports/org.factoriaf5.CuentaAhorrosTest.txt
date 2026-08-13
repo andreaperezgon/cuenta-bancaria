@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: org.factoriaf5.CuentaAhorrosTest
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in org.factoriaf5.CuentaAhorrosTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 s -- in org.factoriaf5.CuentaAhorrosTest

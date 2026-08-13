@@ -37,4 +37,12 @@ void cuentaInactivaNoPermiteConsignar() {
 
     assertEquals(5000, cuenta.saldo);
 }
+@Test
+void cuentaActivaPermiteRetirar() {
+    CuentaAhorros cuenta = new CuentaAhorros(15000, 12);
+
+    cuenta.retirar(2000);
+
+    assertEquals(13000, cuenta.saldo);
+}
 }
