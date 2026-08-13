@@ -38,4 +38,13 @@ void calculaInteresMensual() {
 
     assertEquals(10100, cuenta.saldo);
 }
+@Test
+void extractoMensualActualizaElSaldo() {
+    Cuenta cuenta = new Cuenta(10000, 12);
+    cuenta.comisionMensual = 1000;
+
+    cuenta.extractoMensual();
+
+    assertEquals(9090, cuenta.saldo);
+}
 }
