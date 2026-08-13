@@ -21,3 +21,18 @@ public void retirar(float cantidad) {
 
     numeroRetiros++;
 }
+@Override
+public void consignar(float cantidad) {
+    if (sobregiro > 0) {
+        if (cantidad >= sobregiro) {
+            cantidad -= sobregiro;
+            sobregiro = 0;
+            super.consignar(cantidad);
+        } else {
+            sobregiro -= cantidad;
+            numeroConsignaciones++;
+        }
+    } else {
+        super.consignar(cantidad);
+    }
+}
