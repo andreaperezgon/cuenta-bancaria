@@ -3,6 +3,8 @@ package org.factoriaf5;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 
 public class CuentaAhorrosTest {
@@ -18,5 +20,21 @@ void cuentaConSaldoInsuficienteEstaInactiva() {
     CuentaAhorros cuenta = new CuentaAhorros(5000, 12);
 
     assertFalse(cuenta.isActiva());
+}
+@Test
+void cuentaActivaPermiteConsignar() {
+    CuentaAhorros cuenta = new CuentaAhorros(10000, 12);
+
+    cuenta.consignar(2000);
+
+    assertEquals(12000, cuenta.saldo);
+}
+@Test
+void cuentaInactivaNoPermiteConsignar() {
+    CuentaAhorros cuenta = new CuentaAhorros(5000, 12);
+
+    cuenta.consignar(2000);
+
+    assertEquals(5000, cuenta.saldo);
 }
 }
