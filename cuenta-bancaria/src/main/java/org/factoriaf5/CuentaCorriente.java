@@ -3,6 +3,9 @@ package org.factoriaf5;
 public class CuentaCorriente extends Cuenta {
 
     private float sobregiro;
+    public float getSobregiro() {
+    return sobregiro;
+}
 
     public CuentaCorriente(float saldo, float tasaAnual) {
         super(saldo, tasaAnual);
