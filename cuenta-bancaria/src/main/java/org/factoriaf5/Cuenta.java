@@ -30,3 +30,7 @@ public void calcularInteresMensual() {
     float interesMensual = saldo * tasaMensual / 100;
     saldo += interesMensual;
 }
+public void extractoMensual() {
+    saldo -= comisionMensual;
+    calcularInteresMensual();
+}
