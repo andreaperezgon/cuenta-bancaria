@@ -15,3 +15,7 @@ public Cuenta(float saldo, float tasaAnual) {
     this.numeroRetiros = 0;
     this.comisionMensual = 0;
 }
+public void consignar(float cantidad) {
+    saldo += cantidad;
+    numeroConsignaciones++;
+}
