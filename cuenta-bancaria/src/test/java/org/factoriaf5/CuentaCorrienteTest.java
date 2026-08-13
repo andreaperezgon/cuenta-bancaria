@@ -25,4 +25,14 @@ void consignarReduceElSobregiro() {
     assertEquals(1000, cuenta.getSobregiro());
     assertEquals(0, cuenta.saldo);
 }
+@Test
+void consignacionSuperiorAlSobregiroAumentaSaldo() {
+    CuentaCorriente cuenta = new CuentaCorriente(5000, 12);
+
+    cuenta.retirar(8000);
+    cuenta.consignar(5000);
+
+    assertEquals(0, cuenta.getSobregiro());
+    assertEquals(2000, cuenta.saldo);
+}
 }
