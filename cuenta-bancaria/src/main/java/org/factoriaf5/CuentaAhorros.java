@@ -21,3 +21,13 @@ public void retirar(float cantidad) {
         super.retirar(cantidad);
     }
 }
+@Override
+public void extractoMensual() {
+    if (numeroRetiros > 4) {
+        comisionMensual += (numeroRetiros - 4) * 1000;
+    }
+
+    super.extractoMensual();
+
+    activa = saldo >= 10000;
+}
