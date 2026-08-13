@@ -53,4 +53,20 @@ void cuentaInactivaNoPermiteRetirar() {
 
     assertEquals(5000, cuenta.saldo);
 }
+@Test
+void cobraComisionPorRetirosAdicionales() {
+    CuentaAhorros cuenta = new CuentaAhorros(20000, 0);
+
+    cuenta.retirar(1000);
+    cuenta.retirar(1000);
+    cuenta.retirar(1000);
+    cuenta.retirar(1000);
+    cuenta.retirar(1000);
+    cuenta.retirar(1000);
+
+    cuenta.extractoMensual();
+
+    assertEquals(2000, cuenta.comisionMensual);
+    assertEquals(12000, cuenta.saldo);
+}
 }
