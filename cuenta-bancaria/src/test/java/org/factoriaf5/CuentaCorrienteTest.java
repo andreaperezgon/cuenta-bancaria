@@ -35,4 +35,13 @@ void consignacionSuperiorAlSobregiroAumentaSaldo() {
     assertEquals(0, cuenta.getSobregiro());
     assertEquals(2000, cuenta.saldo);
 }
+@Test
+void retirarDentroDelSaldoNoGeneraSobregiro() {
+    CuentaCorriente cuenta = new CuentaCorriente(5000, 12);
+
+    cuenta.retirar(2000);
+
+    assertEquals(3000, cuenta.saldo);
+    assertEquals(0, cuenta.getSobregiro());
+}
 }
