@@ -22,4 +22,12 @@ void retirarReduceElSaldo() {
 
     assertEquals(600, cuenta.saldo);
 }
+@Test
+void noPermiteRetirarMasDineroQueElSaldo() {
+    Cuenta cuenta = new Cuenta(1000, 12);
+
+    cuenta.retirar(1500);
+
+    assertEquals(1000, cuenta.saldo);
+}
 }
