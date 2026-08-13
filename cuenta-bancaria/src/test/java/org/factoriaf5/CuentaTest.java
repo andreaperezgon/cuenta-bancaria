@@ -14,4 +14,12 @@ public class CuentaTest {
 
         assertEquals(1500, cuenta.saldo);
     }
+    @Test
+void retirarReduceElSaldo() {
+    Cuenta cuenta = new Cuenta(1000, 12);
+
+    cuenta.retirar(400);
+
+    assertEquals(600, cuenta.saldo);
+}
 }
